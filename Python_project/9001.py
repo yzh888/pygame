@@ -1,6 +1,8 @@
 import pygame
 import sys
 import random
+import os
+os.chdir(os.path.dirname(__file__))
 
 pygame.init()
 pygame.mixer.init()
